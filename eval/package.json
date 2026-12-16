@@ -1,0 +1,12 @@
+{
+  "name": "eval",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scenarios": "bun run-scenarios.ts",
+    "audit": "bun auditor/index.ts"
+  },
+  "dependencies": {
+    "viem": "^2.30.1"
+  }
+}

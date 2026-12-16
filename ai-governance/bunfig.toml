@@ -1,0 +1,3 @@
+[test]
+# Forces the mock account, even when .env selects the on-chain one.
+preload = ["./src/__tests__/setup.ts"]

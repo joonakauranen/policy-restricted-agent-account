@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Dependencies, build output and local data
+node_modules/
+dist/
+*.tsbuildinfo
+/account/out/
+/account/cache/
+/account/broadcast/
+/account/.tools/
+/ai-governance/.eliza/
+/eval/out/
+
+# Local notes and tools
+/docs/
+CLAUDE.local.md
+/ai-governance/docs/
+.claude/settings.local.json
+.DS_Store
+.vscode/
+.idea/

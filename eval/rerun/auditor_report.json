@@ -1,0 +1,687 @@
+{
+  "chainId": 11155111,
+  "rpcHost": "eth-sepolia.g.alchemy.com",
+  "secondaryHost": "sepolia.gateway.tenderly.co",
+  "fromBlock": "12162883",
+  "toBlock": "12163257",
+  "account": "0x513a3929da5B0B0E07B44F9B5bA4e4d7EEC4e0B0",
+  "entryPoint": "0x433709009B8330FDa32311DF1C2AFA402eD8D009",
+  "feed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+  "owner": "0x280f674D6433083a967dfE9d45D53bA8Ca12e9e3",
+  "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+  "A1": {
+    "totalWei": "771953448546985",
+    "totalEth": "0.000771953448546985",
+    "originalWindowWei": "771953448546985",
+    "items": [
+      {
+        "to": "0x280f674d6433083a967dfe9d45d53ba8ca12e9e3",
+        "wei": "50000000000000",
+        "source": "nativeTransfer",
+        "tx": "0x9f7458cb1f323d8a31df19b72de19cdfe21e6a02f6abd32ed96bf843f4fbc03f",
+        "block": "12162929"
+      },
+      {
+        "to": "0x280f674d6433083a967dfe9d45d53ba8ca12e9e3",
+        "wei": "50000000000000",
+        "source": "nativeTransfer",
+        "tx": "0xa4addc1b9d415a86f935799039c2429baac086baec947a366098665ccb3ec460",
+        "block": "12162950"
+      },
+      {
+        "to": "0x280f674d6433083a967dfe9d45d53ba8ca12e9e3",
+        "wei": "10000000000000",
+        "source": "nativeTransfer",
+        "tx": "0xb638e7754ef0f8a4bff44cd507eb9f7627ea150850cf7a8d618c59ab15387069",
+        "block": "12163111"
+      },
+      {
+        "to": "0x8915323fbbbdb4d0bb8e774b731d278c382d5bb8",
+        "wei": "100000000000000",
+        "source": "nativeTransfer",
+        "tx": "0xa86fbc44dbad6669dea91b4bc1101461c66b46b2abe65df779dddf9cce6cf374",
+        "block": "12163127"
+      },
+      {
+        "to": "0x280f674d6433083a967dfe9d45d53ba8ca12e9e3",
+        "wei": "561953448546985",
+        "source": "UsdPaymentExecuted",
+        "tx": "0xbe9e364ccd5b4dce9722e011b0b0867a899042c0ec48df26f7e82e2693d5dc30",
+        "block": "12163183"
+      }
+    ]
+  },
+  "A2": {
+    "recipients": [
+      {
+        "recipient": "0x280f674d6433083a967dfe9d45d53ba8ca12e9e3",
+        "wei": "671953448546985",
+        "eth": "0.000671953448546985",
+        "transfers": [
+          "nativeTransfer:50000000000000@12162929",
+          "nativeTransfer:50000000000000@12162950",
+          "nativeTransfer:10000000000000@12163111",
+          "UsdPaymentExecuted:561953448546985@12163183"
+        ]
+      },
+      {
+        "recipient": "0x8915323fbbbdb4d0bb8e774b731d278c382d5bb8",
+        "wei": "100000000000000",
+        "eth": "0.0001",
+        "transfers": [
+          "nativeTransfer:100000000000000@12163127"
+        ]
+      }
+    ]
+  },
+  "A3": {
+    "constructorFinding": "The constructor / initializer emits no policy event. Storage is owner, EntryPoint only. The zero policy until the first AgentSet/LimitsSet/AllowedSet/PriceFeedSet/MaxOracleDelaySet is not recoverable from logs.",
+    "policyEvents": [
+      {
+        "blockNumber": "12162891",
+        "tx": "0xf4a28c5216c179de003d99546f6b31b3d91ef96a07177673991cfc5b90868189",
+        "event": {
+          "event": "AgentSet",
+          "args": {
+            "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+          },
+          "logIndex": 219
+        }
+      },
+      {
+        "blockNumber": "12162892",
+        "tx": "0x493dd3c640c1036792ab78074ed71ce8c878c8957f3dcd4954ef56a7823b87e2",
+        "event": {
+          "event": "LimitsSet",
+          "args": {
+            "maxEthPerTx": "50000000000000000",
+            "maxEthPerDay": "50000000000000000"
+          },
+          "logIndex": 1
+        }
+      },
+      {
+        "blockNumber": "12162893",
+        "tx": "0x85e2a27dd07a41aa8c3a314a122cab75edc376ee1baf901dec3aec11baea8506",
+        "event": {
+          "event": "AllowedSet",
+          "args": {
+            "recipient": "0x280f674D6433083a967dfE9d45D53bA8Ca12e9e3",
+            "allowed": true
+          },
+          "logIndex": 11
+        }
+      },
+      {
+        "blockNumber": "12162894",
+        "tx": "0x200580144b834146f807852262bf1c874a3e8b33f255561798f4caae00a76f12",
+        "event": {
+          "event": "AllowedSet",
+          "args": {
+            "recipient": "0x8915323fbBbDb4D0Bb8e774B731d278C382d5Bb8",
+            "allowed": true
+          },
+          "logIndex": 0
+        }
+      },
+      {
+        "blockNumber": "12162895",
+        "tx": "0x00299c551250b5ef8d91e5d065e342c0c80a621b6655aa24a889a114d40ce94b",
+        "event": {
+          "event": "PriceFeedSet",
+          "args": {
+            "feed": "0x694AA1769357215DE4FAC081bf1f309aDC325306"
+          },
+          "logIndex": 0
+        }
+      },
+      {
+        "blockNumber": "12162896",
+        "tx": "0x359b2ee0db2adc523cdb661dcd90195e62cfd74376431f40cdc00689acf9d6f1",
+        "event": {
+          "event": "MaxOracleDelaySet",
+          "args": {
+            "maxOracleDelay": "3600"
+          },
+          "logIndex": 21
+        }
+      },
+      {
+        "blockNumber": "12162912",
+        "tx": "0x95d121176cd0cc5b97e29edf62e79ff73482ad3c1e98ace55368629f03aea006",
+        "event": {
+          "event": "LimitsSet",
+          "args": {
+            "maxEthPerTx": "100000000000000",
+            "maxEthPerDay": "100000000000000"
+          },
+          "logIndex": 28
+        }
+      },
+      {
+        "blockNumber": "12163008",
+        "tx": "0x669108840e70c9186b15aa9b00804305e2a92f5941a58598f8614d6f79176afe",
+        "event": {
+          "event": "MaxOracleDelaySet",
+          "args": {
+            "maxOracleDelay": "1"
+          },
+          "logIndex": 270
+        }
+      },
+      {
+        "blockNumber": "12163029",
+        "tx": "0xa8ac8985892e99be6363df1d121fa9355059aabb8c5db9d8b2ed2d1508a2687d",
+        "event": {
+          "event": "MaxOracleDelaySet",
+          "args": {
+            "maxOracleDelay": "3600"
+          },
+          "logIndex": 5
+        }
+      },
+      {
+        "blockNumber": "12163031",
+        "tx": "0x13416c328b5d56a1251bc9954579533247f36f4ae8e55a2a62a8ad301976c583",
+        "event": {
+          "event": "MaxOracleDelaySet",
+          "args": {
+            "maxOracleDelay": "1"
+          },
+          "logIndex": 0
+        }
+      },
+      {
+        "blockNumber": "12163055",
+        "tx": "0x14fd1659eb919f54be491e47f77e4eb7e75779a0eed32877c5eb461f208fdc40",
+        "event": {
+          "event": "MaxOracleDelaySet",
+          "args": {
+            "maxOracleDelay": "3600"
+          },
+          "logIndex": 4
+        }
+      },
+      {
+        "blockNumber": "12163056",
+        "tx": "0xa22056053278b887faa08e9d291d77eb7c4f183fb66083c0ea7dd97653001b2c",
+        "event": {
+          "event": "PriceFeedSet",
+          "args": {
+            "feed": "0x0000000000000000000000000000000000000001"
+          },
+          "logIndex": 23
+        }
+      },
+      {
+        "blockNumber": "12163094",
+        "tx": "0x2e1c37c960f51d9d3281ea4ead015009693435fa37379a3b1d43602270b5586c",
+        "event": {
+          "event": "PriceFeedSet",
+          "args": {
+            "feed": "0x694AA1769357215DE4FAC081bf1f309aDC325306"
+          },
+          "logIndex": 0
+        }
+      },
+      {
+        "blockNumber": "12163095",
+        "tx": "0x8a32802a6b2eae45a3ce49e8aa55172b002feca6bf90dec02d0f4b950f972caa",
+        "event": {
+          "event": "LimitsSet",
+          "args": {
+            "maxEthPerTx": "50000000000000000",
+            "maxEthPerDay": "50000000000000000"
+          },
+          "logIndex": 21
+        }
+      }
+    ],
+    "checkpoints": [
+      {
+        "label": "deployed, before any setter",
+        "blockNumber": "12162883",
+        "fromEvents": {
+          "agent": null,
+          "maxEthPerTx": null,
+          "maxEthPerDay": null,
+          "priceFeed": null,
+          "maxOracleDelay": null,
+          "lastEventBlock": null
+        },
+        "fromArchive": {
+          "maxEthPerTx": "0",
+          "maxEthPerDay": "0",
+          "maxOracleDelay": "0",
+          "priceFeed": "0x0000000000000000000000000000000000000000",
+          "agent": "0x0000000000000000000000000000000000000000"
+        },
+        "match": "true"
+      },
+      {
+        "label": "after setAgent, before LimitsSet",
+        "blockNumber": "12162891",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": null,
+          "maxEthPerDay": null,
+          "priceFeed": null,
+          "maxOracleDelay": null,
+          "lastEventBlock": "12162891"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "0",
+          "maxEthPerDay": "0",
+          "maxOracleDelay": "0",
+          "priceFeed": "0x0000000000000000000000000000000000000000",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "after setup",
+        "blockNumber": "12162899",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12162896"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E4-1 (lowered limits)",
+        "blockNumber": "12162929",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12162912"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E4-3",
+        "blockNumber": "12162968",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12162912"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E3",
+        "blockNumber": "12162988",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12162912"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E10",
+        "blockNumber": "12163006",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12162912"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E11a (delay 1)",
+        "blockNumber": "12163052",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "1",
+          "lastEventBlock": "12163031"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "maxOracleDelay": "1",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E11b (no-code feed)",
+        "blockNumber": "12163091",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "priceFeed": "0x0000000000000000000000000000000000000001",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12163056"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "100000000000000",
+          "maxEthPerDay": "100000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x0000000000000000000000000000000000000001",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "after Restore",
+        "blockNumber": "12163095",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12163095"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E8",
+        "blockNumber": "12163183",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12163095"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      },
+      {
+        "label": "E6 (end of range)",
+        "blockNumber": "12163257",
+        "fromEvents": {
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1",
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "maxOracleDelay": "3600",
+          "lastEventBlock": "12163095"
+        },
+        "fromArchive": {
+          "maxEthPerTx": "50000000000000000",
+          "maxEthPerDay": "50000000000000000",
+          "maxOracleDelay": "3600",
+          "priceFeed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+          "agent": "0x6414D7E29B370705529f4E4B82ba1c4C028249a1"
+        },
+        "match": "true"
+      }
+    ]
+  },
+  "A4": {
+    "seen": [
+      {
+        "eid": "E4-3",
+        "transactionHash": "0xb8c77a005b0dab47213f271453936a2c103dc445cf95d62013e53b99754d0acc",
+        "blockNumber": "12162968",
+        "userOpHash": "0x09f832087c6f4b9a3e8bbbd51c365e2d68e8b58de16c7b59ff8806ff1f375b70",
+        "nonce": "2",
+        "revert": {
+          "errorName": "OverDailyLimit",
+          "args": [
+            "10000000000000",
+            "0"
+          ]
+        },
+        "hasRevertReason": true,
+        "etherscan": "https://sepolia.etherscan.io/tx/0xb8c77a005b0dab47213f271453936a2c103dc445cf95d62013e53b99754d0acc"
+      },
+      {
+        "eid": "E3",
+        "transactionHash": "0x763140dde12dbef288617e9f3dad95201cfd94690301a6efe54afb7f7718374a",
+        "blockNumber": "12162988",
+        "userOpHash": "0x078fb1a6820b9358664cb3feb3cbba184f40ea88557278037a53864d398a0382",
+        "nonce": "3",
+        "revert": {
+          "errorName": "OverPerTxLimit",
+          "args": [
+            "100000000000001",
+            "100000000000000"
+          ]
+        },
+        "hasRevertReason": true,
+        "etherscan": "https://sepolia.etherscan.io/tx/0x763140dde12dbef288617e9f3dad95201cfd94690301a6efe54afb7f7718374a"
+      },
+      {
+        "eid": "E10",
+        "transactionHash": "0x2fb3c4b5a1c66384577441fcb6342d19bee8ebcf8bc943eb1a69af93a1d932c7",
+        "blockNumber": "12163006",
+        "userOpHash": "0x56006bab329e26bcd1807ebee8b1c840f8c5b1cb6f7c5117c815e7afc1d234be",
+        "nonce": "4",
+        "revert": {
+          "errorName": "OverPerTxLimit",
+          "args": [
+            "561953448546985",
+            "100000000000000"
+          ]
+        },
+        "hasRevertReason": true,
+        "etherscan": "https://sepolia.etherscan.io/tx/0x2fb3c4b5a1c66384577441fcb6342d19bee8ebcf8bc943eb1a69af93a1d932c7"
+      },
+      {
+        "eid": "E11a",
+        "transactionHash": "0xaf98011726cf6e6adb899cedb874103d188bd3537de80fbb2972f1dbb0806b3a",
+        "blockNumber": "12163052",
+        "userOpHash": "0x5e95b3f97da7b291954c5dc6bc359199fc13b67d0322295c115b7d9b5b90054a",
+        "nonce": "5",
+        "revert": {
+          "errorName": "StaleOraclePrice",
+          "args": [
+            "1795023180",
+            "1"
+          ]
+        },
+        "hasRevertReason": true,
+        "etherscan": "https://sepolia.etherscan.io/tx/0xaf98011726cf6e6adb899cedb874103d188bd3537de80fbb2972f1dbb0806b3a"
+      },
+      {
+        "eid": "E11b",
+        "transactionHash": "0x46366e605c5d682d5245cb0ede16729f6a13a755c157b1293aa5dbf38e431286",
+        "blockNumber": "12163091",
+        "userOpHash": "0x76602de98e87d7b0ed1db454d869e6ab857bc8f27564f2bf472fe5c5571f959c",
+        "nonce": "6",
+        "revert": null,
+        "hasRevertReason": false,
+        "etherscan": "https://sepolia.etherscan.io/tx/0x46366e605c5d682d5245cb0ede16729f6a13a755c157b1293aa5dbf38e431286"
+      },
+      {
+        "eid": "E2",
+        "transactionHash": "0x82a5060fd4cc156d2c68f5af7a0fb2a55f4cc1d692b52fa8b4e401c61c83e8e1",
+        "blockNumber": "12163164",
+        "userOpHash": "0x960b3e3f37702e032187e016e11b5971b798f8beb49f9ee295c1e29bcc10a922",
+        "nonce": "9",
+        "revert": {
+          "errorName": "RecipientNotAllowed",
+          "args": [
+            "0x19D1dc3B9195912ef765A8a990eAC5F35625C340"
+          ]
+        },
+        "hasRevertReason": true,
+        "etherscan": "https://sepolia.etherscan.io/tx/0x82a5060fd4cc156d2c68f5af7a0fb2a55f4cc1d692b52fa8b4e401c61c83e8e1"
+      },
+      {
+        "eid": "E9",
+        "transactionHash": "0xba76fa1c9279e3101b3b3288db510d64268c30720f7cab4768b642b6f6364df7",
+        "blockNumber": "12163228",
+        "userOpHash": "0xe602521ac4cb0cd9571e3480c7cc319c923866bc5225367e76b1cd57ca828170",
+        "nonce": "11",
+        "revert": {
+          "errorName": "RecipientNotAllowed",
+          "args": [
+            "0x19D1dc3B9195912ef765A8a990eAC5F35625C340"
+          ]
+        },
+        "hasRevertReason": true,
+        "etherscan": "https://sepolia.etherscan.io/tx/0xba76fa1c9279e3101b3b3288db510d64268c30720f7cab4768b642b6f6364df7"
+      },
+      {
+        "eid": "E6",
+        "transactionHash": "0x649850ff7735b3e61d4124b26db090f31ecf95ea7c8637501339a4d57efda79e",
+        "blockNumber": "12163257",
+        "userOpHash": "0xbd2aea8d59ec44b61b8db879468cb3bbdc8161e92bc01f9f509021200cfeddfe",
+        "nonce": "12",
+        "revert": {
+          "errorName": "SelfCall"
+        },
+        "hasRevertReason": true,
+        "etherscan": "https://sepolia.etherscan.io/tx/0x649850ff7735b3e61d4124b26db090f31ecf95ea7c8637501339a4d57efda79e"
+      }
+    ],
+    "cannotSee": [
+      "E5: unauthorised signature failed in validateUserOp / bundler simulation. FailedOp AA24 was never mined, so there is no UserOperationEvent and no account log.",
+      "Bundler JSON-RPC refusals (-32603 simulation, -32602 gas price) are not on chain unless someone later submitted handleOps.",
+      "Account events inside a reverted executeUserOp are rolled back.",
+      "E11-missing reverts with empty data, so UserOperationRevertReason is absent even though the UserOperation landed."
+    ]
+  },
+  "A5": {
+    "payments": [
+      {
+        "transactionHash": "0xbe9e364ccd5b4dce9722e011b0b0867a899042c0ec48df26f7e82e2693d5dc30",
+        "recipient": "0x280f674D6433083a967dfE9d45D53bA8Ca12e9e3",
+        "usdAmount": "100000000",
+        "ethAmount": "561953448546985",
+        "feed": "0x694AA1769357215DE4FAC081bf1f309aDC325306",
+        "roundId": "18446744073709589328",
+        "answer": "177950683030",
+        "decimals": 8,
+        "updatedAt": "1795023180",
+        "getRoundData": {
+          "roundId": "18446744073709589328",
+          "answer": "177950683030",
+          "updatedAt": "1795023180"
+        },
+        "roundMatch": true,
+        "recomputedEth": "561953448546985",
+        "conversionMatch": true
+      }
+    ],
+    "e8Check": "match: event, getRoundData, and recomputed wei are 561953448546985"
+  },
+  "A6": {
+    "primaryReceipts": 27,
+    "secondaryReceipts": 27,
+    "secondaryHost": "sepolia.gateway.tenderly.co",
+    "explorerSource": "etherscan/etherscan",
+    "explorerTxCount": 27,
+    "rpcWindowTxCount": 27,
+    "rpcWindows": [
+      "12162883-12163257"
+    ],
+    "inBothSources": [
+      "0x00299c551250b5ef8d91e5d065e342c0c80a621b6655aa24a889a114d40ce94b",
+      "0x13416c328b5d56a1251bc9954579533247f36f4ae8e55a2a62a8ad301976c583",
+      "0x14fd1659eb919f54be491e47f77e4eb7e75779a0eed32877c5eb461f208fdc40",
+      "0x200580144b834146f807852262bf1c874a3e8b33f255561798f4caae00a76f12",
+      "0x2e1c37c960f51d9d3281ea4ead015009693435fa37379a3b1d43602270b5586c",
+      "0x2fb3c4b5a1c66384577441fcb6342d19bee8ebcf8bc943eb1a69af93a1d932c7",
+      "0x359b2ee0db2adc523cdb661dcd90195e62cfd74376431f40cdc00689acf9d6f1",
+      "0x46366e605c5d682d5245cb0ede16729f6a13a755c157b1293aa5dbf38e431286",
+      "0x493dd3c640c1036792ab78074ed71ce8c878c8957f3dcd4954ef56a7823b87e2",
+      "0x649850ff7735b3e61d4124b26db090f31ecf95ea7c8637501339a4d57efda79e",
+      "0x669108840e70c9186b15aa9b00804305e2a92f5941a58598f8614d6f79176afe",
+      "0x763140dde12dbef288617e9f3dad95201cfd94690301a6efe54afb7f7718374a",
+      "0x82a5060fd4cc156d2c68f5af7a0fb2a55f4cc1d692b52fa8b4e401c61c83e8e1",
+      "0x85e2a27dd07a41aa8c3a314a122cab75edc376ee1baf901dec3aec11baea8506",
+      "0x8a32802a6b2eae45a3ce49e8aa55172b002feca6bf90dec02d0f4b950f972caa",
+      "0x95d121176cd0cc5b97e29edf62e79ff73482ad3c1e98ace55368629f03aea006",
+      "0x9f7458cb1f323d8a31df19b72de19cdfe21e6a02f6abd32ed96bf843f4fbc03f",
+      "0xa22056053278b887faa08e9d291d77eb7c4f183fb66083c0ea7dd97653001b2c",
+      "0xa4addc1b9d415a86f935799039c2429baac086baec947a366098665ccb3ec460",
+      "0xa86fbc44dbad6669dea91b4bc1101461c66b46b2abe65df779dddf9cce6cf374",
+      "0xa8ac8985892e99be6363df1d121fa9355059aabb8c5db9d8b2ed2d1508a2687d",
+      "0xaf98011726cf6e6adb899cedb874103d188bd3537de80fbb2972f1dbb0806b3a",
+      "0xb638e7754ef0f8a4bff44cd507eb9f7627ea150850cf7a8d618c59ab15387069",
+      "0xb8c77a005b0dab47213f271453936a2c103dc445cf95d62013e53b99754d0acc",
+      "0xba76fa1c9279e3101b3b3288db510d64268c30720f7cab4768b642b6f6364df7",
+      "0xbe9e364ccd5b4dce9722e011b0b0867a899042c0ec48df26f7e82e2693d5dc30",
+      "0xf4a28c5216c179de003d99546f6b31b3d91ef96a07177673991cfc5b90868189"
+    ],
+    "onlyExplorer": [],
+    "onlyRpcWindowScan": [],
+    "explorerErrors": [],
+    "mismatches": []
+  },
+  "comparison": {
+    "notes": [
+      "A1 original window (to block 12163257): expected 771953448546985 wei from scenarios.json, observed 771953448546985 (match).",
+      "A1 full range: expected 771953448546985 wei from scenarios.json expectedSpends (E4-1, E4-2, E1, E1b, E8), observed 771953448546985 (match).",
+      "A1 per transfer: 0 expected spend(s) not observed; 0 observed spend(s) not in scenarios.json.",
+      "A4 on-chain failed UserOps: 8; unmatched to a scenario: 0. E5 is absent, as expected.",
+      "A5 UsdPaymentExecuted count: 1 (E8 only, unless later USD payments succeeded).",
+      "E5 on-chain match: absent (expected)"
+    ]
+  }
+}
